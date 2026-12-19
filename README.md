@@ -4,6 +4,8 @@
 
 search bar with filters and a toggle u can click or drag, made in React Luau. the animations run on bindings so nothing re-renders while it moves.
 
+[full video](https://youtu.be/08MPKua-I3Y)
+
 ### click or drag
 
 ```lua
